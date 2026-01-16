@@ -60,6 +60,7 @@ ul.tags {
   display: flex;
   list-style-type: none;
   gap: 5px;
+  padding: 0;
 }
 
 footer {
