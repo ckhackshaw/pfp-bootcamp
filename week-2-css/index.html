@@ -9,21 +9,22 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
     />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
-      <div>
-        <div>
+    <header class="main-header">
+      <div class="header-container">
+        <div class="left-header">
           <img src="./images/pfp_header.svg" alt="" />
-          <nav>
-            <ul>
-              <li>About Us</li>
-              <li>Join Us</li>
-              <li>Events</li>
+          <nav class="main-nav">
+            <ul class="nav-list">
+              <li class="nav-item">About Us</li>
+              <li class="nav-item">Join Us</li>
+              <li class="nav-item">Events</li>
             </ul>
           </nav>
         </div>
-        <div>
+        <div class="right-header">
           <form action="">
             <input type="text" />
           </form>
@@ -34,183 +35,192 @@
 
     <main>
       <section>
-        <div>
-          <img src="./images/pfp_banner.svg" alt="" />
-        </div>
-        <div>
-          <h1>Practice programming with magically majestic methods</h1>
-          <p>
-            The perfect place to learn all kinds of programming, from
-            introductory ideas to advanced abstractions.
-          </p>
+        <div class="banner-section">
           <div>
-            <a href="">Join our Discord</a>
-            <a href="">Learn about us</a>
+            <img src="./images/pfp_banner.svg" alt="" />
+          </div>
+          <div>
+            <h1>Practice programming with magically majestic methods</h1>
+            <p>
+              The perfect place to learn all kinds of programming, from
+              introductory ideas to advanced abstractions.
+            </p>
+            <div>
+              <a href="">Join our Discord</a>
+              <a href="">Learn about us</a>
+            </div>
           </div>
         </div>
       </section>
+
       <section>
-        <div>
-          <h2>Recent Articles</h2>
-          <a href="">View All</a>
-        </div>
-        <div>
-          <ul>
-            <li>
-              <a href="">
-                <h3>title</h3>
-                <div>
-                  <p>Author</p>
-                  <p>Date</p>
-                  <p>Some description</p>
-                  <ul>
-                    <li>
-                      <a href="">react</a>
-                    </li>
-                    <li>
-                      <a href="">javascript</a>
-                    </li>
-                  </ul>
-                </div>
-                <p>Some information</p>
-              </a>
-            </li>
+        <div class="recent-articles">
+          <div class="header">
+            <h2>Recent Articles</h2>
+            <a href="">View All</a>
+          </div>
+          <div>
+            <ul class="grid">
+              <li>
+                <a href="">
+                  <h3>title</h3>
+                  <div>
+                    <p>Author</p>
+                    <p>Date</p>
+                    <p>Some description</p>
+                    <ul class="tags">
+                      <li>
+                        <a href="">react</a>
+                      </li>
+                      <li>
+                        <a href="">javascript</a>
+                      </li>
+                    </ul>
+                  </div>
+                  <p>Some information</p>
+                </a>
+              </li>
 
-            <li>
-              <a href="">
-                <h3>title</h3>
-                <div>
-                  <p>Author</p>
-                  <p>Date</p>
-                  <p>Some description</p>
-                  <ul>
-                    <li>
-                      <a href="">react</a>
-                    </li>
-                    <li>
-                      <a href="">javascript</a>
-                    </li>
-                  </ul>
-                </div>
-                <p>Some information</p>
-              </a>
-            </li>
+              <li>
+                <a href="">
+                  <h3>title</h3>
+                  <div>
+                    <p>Author</p>
+                    <p>Date</p>
+                    <p>Some description</p>
+                    <ul class="tags">
+                      <li>
+                        <a href="">react</a>
+                      </li>
+                      <li>
+                        <a href="">javascript</a>
+                      </li>
+                    </ul>
+                  </div>
+                  <p>Some information</p>
+                </a>
+              </li>
 
-            <li>
-              <a href="">
-                <h3>title</h3>
-                <div>
-                  <p>Author</p>
-                  <p>Date</p>
-                  <p>Some description</p>
-                  <ul>
-                    <li>
-                      <a href="">react</a>
-                    </li>
-                    <li>
-                      <a href="">javascript</a>
-                    </li>
-                  </ul>
-                </div>
-                <p>Some information</p>
-              </a>
-            </li>
+              <li>
+                <a href="">
+                  <h3>title</h3>
+                  <div>
+                    <p>Author</p>
+                    <p>Date</p>
+                    <p>Some description</p>
+                    <ul class="tags">
+                      <li>
+                        <a href="">react</a>
+                      </li>
+                      <li>
+                        <a href="">javascript</a>
+                      </li>
+                    </ul>
+                  </div>
+                  <p>Some information</p>
+                </a>
+              </li>
 
-            <li>
-              <a href="">
-                <h3>title</h3>
-                <div>
-                  <p>Author</p>
-                  <p>Date</p>
-                  <p>Some description</p>
-                  <ul>
-                    <li>
-                      <a href="">react</a>
-                    </li>
-                    <li>
-                      <a href="">javascript</a>
-                    </li>
-                  </ul>
-                </div>
-                <p>Some information</p>
-              </a>
-            </li>
-          </ul>
+              <li>
+                <a href="">
+                  <h3>title</h3>
+                  <div>
+                    <p>Author</p>
+                    <p>Date</p>
+                    <p>Some description</p>
+                    <ul class="tags">
+                      <li>
+                        <a href="">react</a>
+                      </li>
+                      <li>
+                        <a href="">javascript</a>
+                      </li>
+                    </ul>
+                  </div>
+                  <p>Some information</p>
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
       </section>
 
       <section>
-        <div>
-          <h2>Collections</h2>
-          <a href="">View All</a>
+        <div class="collections">
+          <div>
+            <h2>Collections</h2>
+            <a href="">View All</a>
+          </div>
+          <div>
+            <ul class="grid">
+              <li>
+                <a href="">
+                  <div>
+                    <img src="" alt="" />
+                    <div>
+                      <h3>Some Title</h3>
+                      <p>Some desc</p>
+                    </div>
+                  </div>
+                  <div>
+                    <a href="">Author</a>
+                    <a href="">View</a>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="">
+                  <div>
+                    <img src="" alt="" />
+                    <div>
+                      <h3>Some Title</h3>
+                      <p>Some desc</p>
+                    </div>
+                  </div>
+                  <div>
+                    <a href="">Author</a>
+                    <a href="">View</a>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="">
+                  <div>
+                    <img src="" alt="" />
+                    <div>
+                      <h3>Some Title</h3>
+                      <p>Some desc</p>
+                    </div>
+                  </div>
+                  <div>
+                    <a href="">Author</a>
+                    <a href="">View</a>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="">
+                  <div>
+                    <img src="" alt="" />
+                    <div>
+                      <h3>Some Title</h3>
+                      <p>Some desc</p>
+                    </div>
+                  </div>
+                  <div>
+                    <a href="">Author</a>
+                    <a href="">View</a>
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
-        <ul>
-          <li>
-            <a href="">
-              <div>
-                <img src="" alt="" />
-                <div>
-                  <h3>Some Title</h3>
-                  <p>Some desc</p>
-                </div>
-              </div>
-              <div>
-                <a href="">Author</a>
-                <a href="">View</a>
-              </div>
-            </a>
-          </li>
-          <li>
-            <a href="">
-              <div>
-                <img src="" alt="" />
-                <div>
-                  <h3>Some Title</h3>
-                  <p>Some desc</p>
-                </div>
-              </div>
-              <div>
-                <a href="">Author</a>
-                <a href="">View</a>
-              </div>
-            </a>
-          </li>
-          <li>
-            <a href="">
-              <div>
-                <img src="" alt="" />
-                <div>
-                  <h3>Some Title</h3>
-                  <p>Some desc</p>
-                </div>
-              </div>
-              <div>
-                <a href="">Author</a>
-                <a href="">View</a>
-              </div>
-            </a>
-          </li>
-          <li>
-            <a href="">
-              <div>
-                <img src="" alt="" />
-                <div>
-                  <h3>Some Title</h3>
-                  <p>Some desc</p>
-                </div>
-              </div>
-              <div>
-                <a href="">Author</a>
-                <a href="">View</a>
-              </div>
-            </a>
-          </li>
-        </ul>
       </section>
     </main>
 
     <footer>
-      <div>
+      <div class="footer">
         <h2>Looking for more?</h2>
         <p>
           Search for your favorite framework or most loved language; we'll share
@@ -220,7 +230,7 @@
           <input type="text" />
           <button type="submit">Submit</button>
         </form>
-        <ul>
+        <ul class="tags">
           <li>Jest</li>
           <li>Node,js</li>
           <li>Computer Science</li>
