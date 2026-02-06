@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style type="text/css">
+      html,
+      body {
+        height: 100%;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      main {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+      }
+
+      ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        min-width: 300px;
+        background: rgb(170, 169, 169);
+        border-radius: 5px;
+        overflow: hidden;
+      }
+
+      li {
+        padding: 15px 20px;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+        cursor: pointer;
+      }
+
+      li:last-child {
+        border-bottom: none;
+      }
+
+      .actions {
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Click an item below to get the content of the list element</h1>
+      <ul>
+        <li>
+          <span index="0">Some content</span>
+        </li>
+      </ul>
+
+      <div class="actions">
+        <button onclick="path()">Get Content</button>
+        <button onclick="chain()">Get Content</button>
+        <button onclick="variable()">Get Content</button>
+      </div>
+    </main>
+    <script type="text/javascript">
+      function path() {
+        const pathSelection = document.querySelector("main > ul > li > span");
+        alert(pathSelection.textContent);
+      }
+
+      function chain() {
+        const chainedSelection = document
+          .querySelector("main")
+          .querySelector("ul")
+          .querySelector("li")
+          .querySelector("span");
+        alert(chainedSelection.textContent);
+      }
+
+      function variable() {
+        const mainElement = document.querySelector("main");
+        const ulElement = mainElement.querySelector("ul");
+        const liElement = ulElement.querySelector("li");
+        const spanElement = ulElement.querySelector("span");
+        alert(spanElement.textContent);
+      }
+    </script>
+  </body>
+</html>
