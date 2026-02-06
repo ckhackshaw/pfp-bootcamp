@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style type="text/css">
+      html,
+      body {
+        height: 100%;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      main {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+      }
+
+      ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        min-width: 300px;
+        background: rgb(170, 169, 169);
+        border-radius: 5px;
+        overflow: hidden;
+      }
+
+      li {
+        padding: 15px 20px;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+        cursor: pointer;
+      }
+
+      li:last-child {
+        border-bottom: none;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Click an item below to change the color</h1>
+      <ul>
+        <li>This is a list item</li>
+        <li>This is a list item</li>
+        <li>This is a list item</li>
+        <li>This is a list item</li>
+        <li>This is a list item</li>
+      </ul>
+    </main>
+    <script type="text/javascript">
+      const colors = ["#F96167", "#F9E795", "#CC313D", "#2F3C7E", "#CADCFC"];
+
+      const changeListItemColor = (e) => {
+        const randomColor = colors[Math.floor(Math.random() * colors.length)];
+        e.currentTarget.style.backgroundColor = randomColor;
+      };
+
+      const els = document.querySelectorAll("li");
+
+      els.forEach((el) => el.addEventListener("click", changeListItemColor));
+    </script>
+  </body>
+</html>
